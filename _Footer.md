@@ -1,0 +1,1 @@
+<p align="center">Wiki for <b>DISM</b> by <a href="https://github.com/samuellouf" target="_blank">SamuelLouf</a>.</p>
